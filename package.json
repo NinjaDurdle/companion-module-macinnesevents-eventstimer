@@ -16,7 +16,7 @@
     "countdown"
   ],
   "license": "MIT",
-  "author": "NinjaDurdle",
+  "author": "Ian MacInnes",
   "repository": {
     "type": "git",
     "url": "https://github.com/NinjaDurdle/companion-module-macinnesevents-eventstimer.git"
