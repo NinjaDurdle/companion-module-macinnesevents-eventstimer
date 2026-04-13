@@ -1,0 +1,16 @@
+{
+  "id": "macinnesevents-eventstimer",
+  "name": "EventsTimer",
+  "shortname": "EventsTimer",
+  "description": "Control EventsTimer network timer via WebSocket. Supports start/pause/stop/reset, time adjustments, mode switching, presets, and live variable updates.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "NinjaDurdle",
+  "bugs": "https://github.com/NinjaDurdle/companion-module-macinnesevents-eventstimer/issues",
+  "repository": "https://github.com/NinjaDurdle/companion-module-macinnesevents-eventstimer",
+  "target_export_version": 4,
+  "runtime_version": "3",
+  "keywords": ["timer", "eventstimer", "countdown", "countup", "clock"],
+  "categories": ["softwaretimer"],
+  "deprecated": false
+}
